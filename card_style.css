@@ -1,0 +1,75 @@
+body {
+    background-color: #FDF5E6;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+    text-align: center;
+}
+.invitation-card {
+    background-image: url('bg.jpeg');
+    background-size: cover;
+    background-position: center;
+    border: 2px solid #d4c4a8;
+    border-radius: 15px;
+    padding: 40px;
+    max-width: 600px;
+    width: 100%;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    margin: auto;
+}
+h1, h2 {
+    color: #8a6d3b;
+    margin-bottom: 20px;
+    font-size: 2.5rem;
+    font-weight: normal;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+h2 {
+    font-size: 1.8rem;
+    margin-top: 30px;
+}
+p {
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+}
+.details {
+    margin: 25px 0;
+    padding: 15px;
+    border-top: 1px dashed #d4c4a8;
+    border-bottom: 1px dashed #d4c4a8;
+}
+.event-list {
+    list-style-type: none;
+    padding-left: 0;
+    counter-reset: event;
+}
+.event-list li {
+    counter-increment: event;
+    margin-bottom: 10px;
+    text-align: center;
+    font-size: 1.1rem;
+    color: #666;
+}
+
+.event-list li::before {
+    content: counter(event) ". ";
+    font-weight: bold;
+    color: #8a6d3b;
+}
+.menu-section {
+    text-align: center;
+}
+.menu-section ul {
+    padding-left: 20px;
+    list-style-position: inside;
+}
+.closing {
+    margin-top: 25px;
+    font-weight: bold;
+    color: #8a6d3b;
+}
